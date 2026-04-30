@@ -1,0 +1,6 @@
+{
+  "name": "InterviewAce AI",
+  "description": "An interactive AI-powered technical interviewer that asks role-specific questions and provides detailed scores, strengths, weaknesses, and improved answers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
