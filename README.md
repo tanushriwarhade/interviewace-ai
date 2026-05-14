@@ -18,3 +18,10 @@ View your app in AI Studio: https://ai.studio/apps/05838916-6efb-4253-a999-29411
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+## Deploy to Vercel
+
+1. Make sure `vercel.json` is included in the project root.
+2. Set `GEMINI_API_KEY` as an environment variable in the Vercel project settings.
+3. Deploy the app from the branch containing these changes.
+4. The app uses `/api/interview` as a serverless function, so the deployment must include the `api/` folder.
